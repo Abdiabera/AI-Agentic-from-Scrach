@@ -1,8 +1,9 @@
-langchain 
-wikipedia 
-langchain-community 
+langchain
+langchain-classic
+langchain-community
 langchain-openai
-langchain-anthropic
+wikipedia
+ddgs
+duckduckgo-search
 python-dotenv
 pydantic
-duckduckgo-search
